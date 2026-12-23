@@ -10,7 +10,7 @@ Traduction intégrale
 
 ## Le Japon a fini par franchir ce pas funeste
 
-Le 18 décembre, le Conseil des ministres japonais a définitivement adopté la nouvelle version des « trois documents de sécurité » (安保三文件). Il accentue ainsi l'évolution de la puissance militaire japonaise dans un sens offensif, opérationnel et expansionniste (进攻性、实战性、扩张性的方向) [1], et mobilise les ressources du pays dans tous les domaines pour les concentrer fortement sur les besoins de l'expansion militaire et du réarmement (扩军备武).
+Le 18 décembre, le Conseil des ministres japonais a définitivement adopté la nouvelle version des « trois documents de sécurité ». Il accentue ainsi l'évolution de la puissance militaire japonaise dans un sens offensif, opérationnel et expansionniste, et mobilise les ressources du pays dans tous les domaines pour les concentrer fortement sur les besoins de l'expansion militaire et du réarmement.
 
 Composés de la Stratégie de sécurité nationale, de la Stratégie de défense nationale et du Plan de développement des capacités de défense, les « trois documents de sécurité » forment le cadre suprême de la politique de sécurité nationale du Japon et le fondement de la construction de ses capacités de défense. 
 
@@ -18,7 +18,7 @@ Depuis son arrivée au pouvoir, le gouvernement Takaichi agite à grand bruit la
 
 **Quels sont les changements apportés par la nouvelle version ?**
 
-Premièrement, elle rehausse le concept opérationnel et fait de la « capacité de déni » (拒止能力) un objectif majeur du développement des forces de défense. 
+Premièrement, elle rehausse le concept opérationnel et fait de la « capacité de déni » un objectif majeur du développement des forces de défense. 
 
 Les autorités japonaises habillent cette « capacité de déni » d'éléments de langage tels que « empêcher la coercition et l'agression de l'adversaire ». 
 
@@ -26,9 +26,9 @@ Sa finalité réelle est de renforcer l'aptitude du Japon à façonner activemen
 
 Concrètement, le Japon développera en priorité quatre grandes capacités : frappe à longue distance, défense aérienne et antimissile, combat sans équipage et combat dans la durée. 
 
-En approfondissant l'intégration militaire nippo-américaine et en renforçant la coopération militaire avec les pays dits « partageant les mêmes vues » (志同道合国家) [2], il bâtira un système militaire global, couvrant la dissuasion en temps de paix, les opérations en temps de guerre et le soutien au combat prolongé.
+En approfondissant l'intégration militaire nippo-américaine et en renforçant la coopération militaire avec les pays dits « partageant les mêmes vues », il bâtira un système militaire global, couvrant la dissuasion en temps de paix, les opérations en temps de guerre et le soutien au combat prolongé.
 
-Deuxièmement, elle poursuit la construction de la « capacité de défense à distance de sécurité » (防区外防卫能力, stand-off) et cherche à bâtir un système de frappe à longue distance multidimensionnel. 
+Deuxièmement, elle poursuit la construction de la « capacité de défense à distance de sécurité » (防区外防卫能力) et cherche à bâtir un système de frappe à longue distance multidimensionnel. 
 
 Cette « capacité de défense à distance de sécurité » a pour cœur, en substance, les forces de frappe à longue distance ; elle renforce l'aptitude à frapper depuis l'extérieur de la portée de l'adversaire. 
 
@@ -40,7 +40,7 @@ La nouvelle version des « trois documents de sécurité » prévoit d'investir 
 
 Elle prévoit aussi de construire de grands sous-marins dotés de systèmes de lancement vertical de missiles (VLS, Vertical Launching System), afin d'étendre les forces de frappe à longue distance à de multiples plateformes, terrestres, navales de surface et sous-marines.
 
-Troisièmement, elle renforce la « capacité de combat dans la durée » (持续作战能力) et accélère la construction d'un complexe militaro-industriel moderne (现代军工复合体) [3]. 
+Troisièmement, elle renforce la capacité de combat dans la durée et accélère la construction d'un consortium militaro-industriel moderne. 
 
 La nouvelle version des « trois documents de sécurité » classe la « capacité de combat dans la durée » parmi les domaines de développement prioritaires. Elle vise à accroître les stocks de munitions et de missiles, à renforcer la maintenance des équipements et à perfectionner le ravitaillement logistique, afin d'améliorer l'aptitude du Japon à poursuivre le combat dans une guerre longue ou une guerre d'usure. 
 
@@ -50,7 +50,9 @@ Celle-ci introduit la notion de « capacité de production de réserve » (预�
 
 Le gouvernement prévoit également d'appliquer aux installations de production à valeur stratégique le modèle « propriété de l'État, exploitation par un contractant » (GOCO, Government-Owned, Contractor-Operated), qui renforce son intervention directe dans l'industrie de l'armement.
 
-Quatrièmement, elle accélère le développement des capacités dans les domaines de combat émergents, comme les systèmes sans équipage et l'intelligence artificielle, et cherche à s'emparer des hauteurs dominantes de la guerre moderne (抢占现代战争制高点) [4]. 
+Quatrièmement, elle accélère le développement des capacités dans les domaines de combat émergents, comme les systèmes sans équipage et l'intelligence artificielle, et cherche à s'emparer des hauteurs dominantes de la guerre moderne (抢占现代战争制高点) [1].
+
+[1] 抢占……制高点. Formule courante du discours du Parti sur la compétition technologique (抢占科技竞争制高点). Effet de miroir : le rapport au XXe Congrès (2022) demande d'accélérer le développement des forces de combat sans équipage et intelligentes (无人智能作战力量).
 
 Au nom de la « réponse aux nouveaux modes de combat », la nouvelle version des « trois documents de sécurité » propose de renforcer en priorité les capacités d'attaque et de défense des équipements sans équipage, d'aide à la décision par l'intelligence artificielle, de connaissance de la situation spatiale et de combat dans le cyberespace et l'espace électromagnétique. 
 
@@ -108,7 +110,7 @@ Notes de bas de page
 
 [3] 军工复合体. Terme déjà installé dans le discours officiel sur le Japon. Pour Zhang Xiaogang, porte-parole du ministère de la Défense, ce complexe a jadis servi de moteur au militarisme japonais et vient d'être réactivé.
 
-[4] 抢占……制高点. Formule courante du discours du Parti sur la compétition technologique (抢占科技竞争制高点). Effet de miroir : le rapport au XXe Congrès (2022) demande d'accélérer le développement des forces de combat sans équipage et intelligentes (无人智能作战力量).
+
 
 [5] 军民两用. Terme technique international. Le lecteur chinois pensera à la « fusion militaro-civile » (军民融合), stratégie nationale en Chine. Yao reproche au Japon une démarche comparable
 
