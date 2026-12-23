@@ -50,9 +50,9 @@ Celle-ci introduit la notion de « capacité de production de réserve » (预�
 
 Le gouvernement prévoit également d'appliquer aux installations de production à valeur stratégique le modèle « propriété de l'État, exploitation par un contractant » (GOCO, Government-Owned, Contractor-Operated), qui renforce son intervention directe dans l'industrie de l'armement.
 
-Quatrièmement, elle accélère le développement des capacités dans les domaines de combat émergents, comme les systèmes sans équipage et l'intelligence artificielle, et cherche à s'emparer des hauteurs dominantes de la guerre moderne (抢占现代战争制高点) [1].
+Quatrièmement, elle accélère le développement des capacités dans les domaines de combat émergents, comme les systèmes sans équipage et l'intelligence artificielle, et cherche à s'emparer des hauteurs dominantes de la guerre moderne (抢占现代战争制高点) [^1].
 
-[1]: 抢占……制高点. Formule courante du discours du Parti sur la compétition technologique (抢占科技竞争制高点). Effet de miroir : le rapport au XXe Congrès (2022) demande d'accélérer le développement des forces de combat sans équipage et intelligentes (无人智能作战力量).
+[^1]: 抢占……制高点. Formule courante du discours du Parti sur la compétition technologique (抢占科技竞争制高点). Effet de miroir : le rapport au XXe Congrès (2022) demande d'accélérer le développement des forces de combat sans équipage et intelligentes (无人智能作战力量).
 
 Au nom de la « réponse aux nouveaux modes de combat », la nouvelle version des « trois documents de sécurité » propose de renforcer en priorité les capacités d'attaque et de défense des équipements sans équipage, d'aide à la décision par l'intelligence artificielle, de connaissance de la situation spatiale et de combat dans le cyberespace et l'espace électromagnétique. 
 
@@ -66,9 +66,9 @@ Une fois comptés les crédits complémentaires liés à la guerre cognitive, à
 
 Leur part dans le produit intérieur brut (PIB) devrait s'élever à 3 % pour l'exercice 2031. 
 
-Pour s'assurer des ressources, le gouvernement Takaichi lèvera des fonds au moyen de réformes budgétaires et fiscales, arrimant davantage encore l'économie et la société japonaises au char de guerre de l'expansion militaire et du réarmement (绑上扩军备武战车) [2].
+Pour s'assurer des ressources, le gouvernement Takaichi lèvera des fonds au moyen de réformes budgétaires et fiscales, arrimant davantage encore l'économie et la société japonaises au char de guerre de l'expansion militaire et du réarmement (绑上扩军备武战车) [^2].
 
-[2]: 绑上扩军备武战车. Image classique de la propagande chinoise : un peuple enchaîné à la machine de guerre par ses dirigeants. Elle veut séparer la population de son gouvernement.
+[^2]: 绑上扩军备武战车. Image classique de la propagande chinoise : un peuple enchaîné à la machine de guerre par ses dirigeants. Elle veut séparer la population de son gouvernement.
 
 Par ailleurs, en matière de politique nucléaire, le parti au pouvoir a connu d'âpres luttes internes durant la révision. 
 
@@ -86,9 +86,9 @@ Droitisation de la politique, expansion militaire, conservatisme croissant des c
 
 Cette année marque le 80e anniversaire de l'ouverture du procès de Tokyo. 
 
-Les forces de droite japonaises (日本右翼势力) [3] en profitent pour propager sans retenue une conception de l'histoire « hostile au procès de Tokyo ». Elles se livrent à grande échelle à l'« empoisonnement des données » au moyen de l'intelligence artificielle, déforment les conclusions établies de l'histoire et embellissent les crimes d'agression.
+Les forces de droite japonaises (日本右翼势力) [^3] en profitent pour propager sans retenue une conception de l'histoire « hostile au procès de Tokyo ». Elles se livrent à grande échelle à l'« empoisonnement des données » au moyen de l'intelligence artificielle, déforment les conclusions établies de l'histoire et embellissent les crimes d'agression.
 
-[3]: 日本右翼势力. Lexique officiel qui attribue la faute à une minorité et ménage le peuple japonais.
+[^3]: 日本右翼势力. Lexique officiel qui attribue la faute à une minorité et ménage le peuple japonais.
 
 Cette année marque aussi le 80e anniversaire de la promulgation de la Constitution du Japon. Son article 9, qui dispose que le Japon ne maintient pas de potentiel de guerre et lui dénie le droit de belligérance, fut la garantie fondamentale du retour du Japon d'après-guerre dans la communauté internationale. 
 
@@ -98,17 +98,17 @@ Il cherche à conférer aux Forces d'autodéfense un statut « conforme à la Co
 
 La nouvelle Stratégie de sécurité nationale définit la Chine comme « un sujet de grave préoccupation persistant pour le Japon et la communauté internationale » et « le plus grand défi stratégique jamais rencontré ». 
 
-Elle affirme vouloir y répondre en s'appuyant sur la « puissance nationale globale » (综合国力) [4] du Japon et sur la coopération avec ses alliés et partenaires.
+Elle affirme vouloir y répondre en s'appuyant sur la « puissance nationale globale » (综合国力) [^4] du Japon et sur la coopération avec ses alliés et partenaires.
 
-[4]: 综合国力. Yao cite ici le document japonais. L'expression est aussi un concept majeur de la pensée stratégique chinoise depuis Deng Xiaoping.
+[^4]: 综合国力. Yao cite ici le document japonais. L'expression est aussi un concept majeur de la pensée stratégique chinoise depuis Deng Xiaoping.
 
-Développer ainsi une coopération militaire exclusive et dirigée contre un tiers (针对第三方的排他性军事合作) [5] accélère la tendance de l'architecture de sécurité régionale à la formation de camps et de blocs, et aggrave encore l'antagonisme et les tensions dans la région. 
+Développer ainsi une coopération militaire exclusive et dirigée contre un tiers (针对第三方的排他性军事合作) [^5] accélère la tendance de l'architecture de sécurité régionale à la formation de camps et de blocs, et aggrave encore l'antagonisme et les tensions dans la région. 
 
-[5]: 针对第三方 / 排他性 / 阵营化、集团化. Écho à l'Initiative pour la sécurité mondiale (全球安全倡议, 2022), qui rejette la politique des blocs et la confrontation de camps (集团政治、阵营对抗). La diplomatie chinoise dit de ses propres partenariats qu'ils ne visent aucun tiers (不针对第三方).
+[^5]: 针对第三方 / 排他性 / 阵营化、集团化. Écho à l'Initiative pour la sécurité mondiale (全球安全倡议, 2022), qui rejette la politique des blocs et la confrontation de camps (集团政治、阵营对抗). La diplomatie chinoise dit de ses propres partenariats qu'ils ne visent aucun tiers (不针对第三方).
 
-Les multiples dérives dangereuses du gouvernement Takaichi, qui veut forger un « État capable de faire la guerre » (能战国家), portent un coup sévère à l'ordre international d'après-guerre (战后国际秩序) [6] et constituent un danger réel pour la paix et la stabilité régionales. La communauté internationale doit faire preuve d'une haute vigilance et y mettre un terme.
+Les multiples dérives dangereuses du gouvernement Takaichi, qui veut forger un « État capable de faire la guerre » (能战国家), portent un coup sévère à l'ordre international d'après-guerre (战后国际秩序) [^6] et constituent un danger réel pour la paix et la stabilité régionales. La communauté internationale doit faire preuve d'une haute vigilance et y mettre un terme.
 
-[6]: 战后国际秩序. Pour Pékin, cet ordre repose sur les déclarations du Caire et de Potsdam. L'expression porte donc une allusion à Taïwan, que le texte ne nomme pas.
+[^6]: 战后国际秩序. Pour Pékin, cet ordre repose sur les déclarations du Caire et de Potsdam. L'expression porte donc une allusion à Taïwan, que le texte ne nomme pas.
 
 
 
