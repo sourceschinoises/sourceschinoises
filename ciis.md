@@ -110,9 +110,5 @@ Les multiples dérives dangereuses du gouvernement Takaichi, qui veut forger un 
 
 [6]: 战后国际秩序. Pour Pékin, cet ordre repose sur les déclarations du Caire et de Potsdam. L'expression porte donc une allusion à Taïwan, que le texte ne nomme pas.
 
-----------
-Notes de bas de page
 
-----------
 
-Sources chinoises, 2026
