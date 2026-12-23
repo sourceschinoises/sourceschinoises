@@ -2,7 +2,7 @@ Sources chinoises, le 24 décembre 2026
 
 <link rel="stylesheet" href="brief-style-V2.css">
 
-Traduction de l'article 日本还是迈出了这险恶一步, par Yao Zeyu (姚泽宇), dans le Beijing Ribao (北京日报), 19 décembre 2026.
+Traduction de l'article [日本还是迈出了这险恶一步](https://news.bjd.com.cn/2026/12/19/12073273.shtml), par Yao Zeyu (姚泽宇), dans le Beijing Ribao (北京日报), 19 décembre 2026.
 
 Yao Zeyu est chercheur assistant à l'Institut Asie-Pacifique du China Institute of International Studies (CIIS, 中国国际问题研究院). Il travaille sur les relations sino-japonaises, la politique japonaise et l'Asie du Nord-Est. Il a notamment publié sur les bases d'Okinawa, la politique chinoise de Kishida et la coopération américano-japonaise en mer de Chine méridionale. Le CIIS est rattaché au ministère chinois des Affaires étrangères.
 
