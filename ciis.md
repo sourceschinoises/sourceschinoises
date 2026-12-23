@@ -56,9 +56,9 @@ Quatrièmement, elle accélère le développement des capacités dans les domain
 
 Au nom de la « réponse aux nouveaux modes de combat », la nouvelle version des « trois documents de sécurité » propose de renforcer en priorité les capacités d'attaque et de défense des équipements sans équipage, d'aide à la décision par l'intelligence artificielle, de connaissance de la situation spatiale et de combat dans le cyberespace et l'espace électromagnétique. 
 
-La Stratégie relative à la base industrielle de défense propose, à l'horizon de l'exercice 2035, de porter à environ 13 000 milliards de yens la taille du marché des domaines à double usage militaire et civil (军民两用) [5], tels que les semi-conducteurs et les drones. Le gouvernement Takaichi prévoit en outre d'installer d'ici à 2031 des pôles de recherche militaire permanents dans les universités et autres institutions scientifiques. 
+La Stratégie relative à la base industrielle de défense propose, à l'horizon de l'exercice 2035, de porter à environ 13 000 milliards de yens la taille du marché des domaines à double usage militaire et civil, tels que les semi-conducteurs et les drones. Le gouvernement Takaichi prévoit en outre d'installer d'ici à 2031 des pôles de recherche militaire permanents dans les universités et autres institutions scientifiques. 
 
-Il entend favoriser la conversion vers la recherche militaire des résultats de la recherche civile, notamment en intelligence artificielle et en technologies spatiales, et amener ainsi le monde universitaire japonais à fournir un appui important à la progression du « militarisme de type nouveau » (新型军国主义) [6].
+Il entend favoriser la conversion vers la recherche militaire des résultats de la recherche civile, notamment en intelligence artificielle et en technologies spatiales, et amener ainsi le monde universitaire japonais à fournir un appui important à la progression du « militarisme de type nouveau ».
 
 Cinquièmement, elle entraîne une envolée des dépenses de défense, garantie financière de l'expansion militaire. Le nouveau Plan de développement des capacités de défense fixe le budget quinquennal total de la défense à 66 300 milliards de yens pour les exercices 2027 à 2031, soit une hausse d'environ 54 % par rapport au plan quinquennal précédent. 
 
@@ -66,72 +66,52 @@ Une fois comptés les crédits complémentaires liés à la guerre cognitive, à
 
 Leur part dans le produit intérieur brut (PIB) devrait s'élever à 3 % pour l'exercice 2031. 
 
-Pour s'assurer des ressources, le gouvernement Takaichi lèvera des fonds au moyen de réformes budgétaires et fiscales, arrimant davantage encore l'économie et la société japonaises au char de guerre de l'expansion militaire et du réarmement (绑上扩军备武战车) [7].
+Pour s'assurer des ressources, le gouvernement Takaichi lèvera des fonds au moyen de réformes budgétaires et fiscales, arrimant davantage encore l'économie et la société japonaises au char de guerre de l'expansion militaire et du réarmement (绑上扩军备武战车) [2].
+
+[2] 绑上扩军备武战车. Image classique de la propagande chinoise : un peuple enchaîné à la machine de guerre par ses dirigeants. Elle veut séparer la population de son gouvernement.
 
 Par ailleurs, en matière de politique nucléaire, le parti au pouvoir a connu d'âpres luttes internes durant la révision. 
 
-Elles portaient sur l'opportunité de prévoir une exception au principe de « non-introduction » (不运进), l'un des « trois principes non nucléaires » (无核三原则) [8], et d'autoriser l'entrée d'armes nucléaires au Japon en cas d'urgence. 
+Elles portaient sur l'opportunité de prévoir une exception au principe de « non-introduction », l'un des « trois principes non nucléaires », et d'autoriser l'entrée d'armes nucléaires au Japon en cas d'urgence. 
 
 Au final, la nouvelle version des « trois documents de sécurité » conserve la formulation relative au maintien des « trois principes non nucléaires » et n'inscrit aucune clause d'exception. 
 
-La nouvelle Stratégie de sécurité nationale ajoute toutefois un passage sur le renforcement de l'effectivité de la « dissuasion élargie » (延伸威慑) des États-Unis, qui vide de sa substance le principe de « non-introduction ». 
+La nouvelle Stratégie de sécurité nationale ajoute toutefois un passage sur le renforcement de l'effectivité de la « dissuasion élargie » des États-Unis, qui vide de sa substance le principe de « non-introduction ». 
 
 La nouvelle version des « trois documents de sécurité » indique en outre qu'une conclusion « sera rendue, avec l'exercice 2027 pour objectif, sur l'opportunité d'introduire des sous-marins à propulsion nucléaire », ce qui ménage un espace politique à leur introduction.
 
 Depuis l'arrivée au pouvoir du gouvernement Takaichi, le développement national du Japon est entré dans un tournant sans précédent depuis la guerre. 
 
-Droitisation de la politique, expansion militaire, conservatisme croissant des courants de pensée dans la société et extension abusive de la sécurité à la coopération économique et commerciale (经贸合作泛安全化) [9] s'entremêlent, se superposent et se renforcent mutuellement.
+Droitisation de la politique, expansion militaire, conservatisme croissant des courants de pensée dans la société et extension abusive de la sécurité à la coopération économique et commerciale s'entremêlent, se superposent et se renforcent mutuellement.
 
 Cette année marque le 80e anniversaire de l'ouverture du procès de Tokyo. 
 
-Les forces de droite japonaises (日本右翼势力) [10] en profitent pour propager sans retenue une conception de l'histoire « hostile au procès de Tokyo ». Elles se livrent à grande échelle à l'« empoisonnement des données » au moyen de l'intelligence artificielle, déforment les conclusions établies de l'histoire (历史定论) [10] et embellissent les crimes d'agression.
+Les forces de droite japonaises (日本右翼势力) [3] en profitent pour propager sans retenue une conception de l'histoire « hostile au procès de Tokyo ». Elles se livrent à grande échelle à l'« empoisonnement des données » au moyen de l'intelligence artificielle, déforment les conclusions établies de l'histoire (历史定论) [10] et embellissent les crimes d'agression.
+
+[3] 日本右翼势力. Lexique officiel qui attribue la faute à une minorité et ménage le peuple japonais.
 
 Cette année marque aussi le 80e anniversaire de la promulgation de la Constitution du Japon. Son article 9, qui dispose que le Japon ne maintient pas de potentiel de guerre et lui dénie le droit de belligérance, fut la garantie fondamentale du retour du Japon d'après-guerre dans la communauté internationale. 
 
 Or le gouvernement Takaichi veut aujourd'hui imposer une révision constitutionnelle. 
 
-Il cherche à conférer aux Forces d'autodéfense un statut « conforme à la Constitution » et à lever les obstacles juridiques à la « remilitarisation » du Japon (再军事化) [11].
+Il cherche à conférer aux Forces d'autodéfense un statut « conforme à la Constitution » et à lever les obstacles juridiques à la « remilitarisation » du Japon.
 
 La nouvelle Stratégie de sécurité nationale définit la Chine comme « un sujet de grave préoccupation persistant pour le Japon et la communauté internationale » et « le plus grand défi stratégique jamais rencontré ». 
 
-Elle affirme vouloir y répondre en s'appuyant sur la « puissance nationale globale » (综合国力) [12] du Japon et sur la coopération avec ses alliés et partenaires. 
+Elle affirme vouloir y répondre en s'appuyant sur la « puissance nationale globale » (综合国力) [4] du Japon et sur la coopération avec ses alliés et partenaires.
 
-Développer ainsi une coopération militaire exclusive et dirigée contre un tiers (针对第三方的排他性军事合作) [13] accélère la tendance de l'architecture de sécurité régionale à la formation de camps et de blocs (阵营化、集团化) [13], et aggrave encore l'antagonisme et les tensions dans la région. 
+[4] 综合国力. Yao cite ici le document japonais. L'expression est aussi un concept majeur de la pensée stratégique chinoise depuis Deng Xiaoping.
 
-Les multiples dérives dangereuses du gouvernement Takaichi, qui veut forger un « État capable de faire la guerre » (能战国家), portent un coup sévère à l'ordre international d'après-guerre (战后国际秩序) [14] et constituent un danger réel pour la paix et la stabilité régionales. La communauté internationale doit faire preuve d'une haute vigilance et y mettre résolument un terme (高度警惕和坚决遏止).
+Développer ainsi une coopération militaire exclusive et dirigée contre un tiers (针对第三方的排他性军事合作) [5] accélère la tendance de l'architecture de sécurité régionale à la formation de camps et de blocs, et aggrave encore l'antagonisme et les tensions dans la région. 
+
+[5] 针对第三方 / 排他性 / 阵营化、集团化. Écho à l'Initiative pour la sécurité mondiale (全球安全倡议, 2022), qui rejette la politique des blocs et la confrontation de camps (集团政治、阵营对抗). La diplomatie chinoise dit de ses propres partenariats qu'ils ne visent aucun tiers (不针对第三方).
+
+Les multiples dérives dangereuses du gouvernement Takaichi, qui veut forger un « État capable de faire la guerre » (能战国家), portent un coup sévère à l'ordre international d'après-guerre (战后国际秩序) [6] et constituent un danger réel pour la paix et la stabilité régionales. La communauté internationale doit faire preuve d'une haute vigilance et y mettre un terme.
+
+[6] 战后国际秩序. Pour Pékin, cet ordre repose sur les déclarations du Caire et de Potsdam. L'expression porte donc une allusion à Taïwan, que le texte ne nomme pas.
 
 ----------
-
 Notes de bas de page
-
-[1] 进攻性、实战性、扩张性的方向. Reprise presque littérale du ministère des Affaires étrangères. Mao Ning emploie le couple « offensif, expansionniste » (进攻性、扩张性) le 7 avril 2026 ; Guo Jiakun le répète le 24 avril. Yao ajoute « opérationnel » (实战性).
-
-[2] 所谓“志同道合国家”. Traduction du like-minded countries occidental. « Dits » (所谓) et les guillemets marquent le rejet : Pékin y voit l'habillage d'une politique de blocs.
-
-[3] 军工复合体. Terme déjà installé dans le discours officiel sur le Japon. Pour Zhang Xiaogang, porte-parole du ministère de la Défense, ce complexe a jadis servi de moteur au militarisme japonais et vient d'être réactivé.
-
-
-
-[5] 军民两用. Terme technique international. Le lecteur chinois pensera à la « fusion militaro-civile » (军民融合), stratégie nationale en Chine. Yao reproche au Japon une démarche comparable
-
-[6] 新型军国主义. Le tifa (提法) central du texte. Le 3 septembre 2026, le ministère des Affaires étrangères promet de faire barrage à ce militarisme, qui avancerait sous le couvert d'une « normalisation nationale » (国家正常化)
-
-[7] 绑上……战车. Image classique de la propagande chinoise : un peuple enchaîné à la machine de guerre par ses dirigeants. Elle veut séparer la population de son gouvernement.
-
-[8] 无核三原则. Principes japonais énoncés en 1967 : ne pas posséder, ne pas fabriquer, ne pas introduire (不拥有、不制造、不运进).
-
-[9] 泛安全化. Terme employé par Pékin contre les restrictions technologiques et commerciales occidentales. Il désigne l'extension jugée abusive de la sécurité nationale à l'économie.
-
-[10] 日本右翼势力 / 历史定论. Lexique officiel de la mémoire de guerre. Le premier terme attribue la faute à une minorité et ménage le peuple japonais. Le second érige le verdict de Tokyo en vérité close.
-
-[11] 再军事化. Le ministère des Affaires étrangères présente cette remilitarisation comme un fait avéré et l'associe au « militarisme de type nouveau ». En mai 2026, il la compare à un « rhinocéros gris » (灰犀牛), danger visible et négligé.
-
-[12] 综合国力. Yao cite ici le document japonais. L'expression est aussi un concept majeur de la pensée stratégique chinoise depuis Deng Xiaoping.
-
-[13] 针对第三方 / 排他性 / 阵营化、集团化. Écho à l'Initiative pour la sécurité mondiale (全球安全倡议, 2022), qui rejette la politique des blocs et la confrontation de camps (集团政治、阵营对抗). La diplomatie chinoise dit de ses propres partenariats qu'ils ne visent aucun tiers (不针对第三方).
-
-[14] 战后国际秩序. Pour Pékin, cet ordre repose sur les déclarations du Caire et de Potsdam. L'expression porte donc une allusion à Taïwan, que le texte ne nomme pas.
-
 
 ----------
 
